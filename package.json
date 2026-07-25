@@ -4,6 +4,8 @@
   "version": "1.0.1",
   "description": "GPU-accelerated WebGL phosphor display simulator.",
   "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.esm.js",
   "homepage": "https://JXUE0.github.io/Phosphor-Grid-Render",
   "license": "MIT",
   "repository": {
@@ -19,10 +21,10 @@
     "phosphor",
     "shader",
     "display-simulator",
-"gpu-acceleration",
-"render",
-"subpixel",
-"webgl2",
+    "gpu-acceleration",
+    "render",
+    "subpixel",
+    "webgl2"
   ],
   "files": [
     "dist",
@@ -44,7 +46,6 @@
   },
   "devDependencies": {
     "gh-pages": "^6.1.1",
-    "main": "^1000.0.1",
     "typescript": "^5.2.2",
     "vite": "^5.0.0"
   }
