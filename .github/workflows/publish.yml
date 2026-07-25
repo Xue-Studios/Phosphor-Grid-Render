@@ -24,4 +24,8 @@ jobs:
       - run: corepack enable
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
+      
+      - name: Update version from tag
+        run: npm version ${{ github.ref_name }} --no-git-tag-version --allow-same-version
+
       - run: npm publish --access public --provenance
