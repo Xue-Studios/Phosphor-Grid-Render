@@ -1,7 +1,7 @@
 {
   "name": "phosphor-grid",
   "private": false,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "GPU-accelerated WebGL phosphor display simulator.",
   "type": "module",
   "homepage": "https://JXUE0.github.io/Phosphor-Grid-Render",
@@ -18,7 +18,11 @@
     "crt",
     "phosphor",
     "shader",
-    "display-simulator"
+    "display-simulator",
+"gpu-acceleration",
+"render",
+"subpixel",
+"webgl2",
   ],
   "files": [
     "dist",
