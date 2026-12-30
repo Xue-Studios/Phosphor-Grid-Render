@@ -6,14 +6,14 @@
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.esm.js",
-  "homepage": "https://JXUE0.github.io/Phosphor-Grid-Render",
+  "homepage": "https://xue-studios.github.io/Phosphor-Grid-Render/",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/JXUE0/Phosphor-Grid-Render.git"
+    "url": "git+https://github.com/Xue-Studios/Phosphor-Grid-Render.git"
   },
   "bugs": {
-    "url": "https://github.com/JXUE0/Phosphor-Grid-Render/issues"
+    "url": "https://github.com/Xue-Studios/Phosphor-Grid-Render/issues"
   },
   "keywords": [
     "webgl",
