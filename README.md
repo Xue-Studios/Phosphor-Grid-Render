@@ -8,7 +8,7 @@ A GPU‑accelerated CRT phosphor sub‑pixel renderer built with **TypeScript**,
   <img src="docs/preview.png" alt="Phosphor Grid Simulator Demo" width="600px" />
 </p>
 
-> **Live demo:** [https://JXUE0.github.io/Phosphor-Grid-Render/]
+> **Live demo:** <https://xue-studios.github.io/Phosphor-Grid-Render/>
 
 ## Features
 
@@ -29,7 +29,7 @@ A GPU‑accelerated CRT phosphor sub‑pixel renderer built with **TypeScript**,
 
 ```bash
 # Clone the repo
-git clone https://github.com/JXUE0/Phosphor-Grid-Render.git
+git clone https://github.com/Xue-Studios/Phosphor-Grid-Render.git
 cd Phosphor-Grid-Render
 
 # Install dependencies (pnpm is used, but npm/yarn work too)
